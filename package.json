@@ -1,0 +1,59 @@
+{
+  "name": "@fluritheme/countdown",
+  "version": "1.0.0",
+  "description": "Flip clock countdown timer for any website: a bar, a corner card or an inline block counts down to New Year, a sale or a launch with real flipping digits, then celebrates with fireworks or confetti at zero. Time zones, per-visitor evergreen timers, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "František Gejdoš",
+    "url": "https://fluri.xyz/founder/",
+    "email": "fluritheme@gmail.com"
+  },
+  "homepage": "https://fluri.xyz/flip-countdown/",
+  "keywords": [
+    "countdown",
+    "countdown-timer",
+    "flip-clock",
+    "flipclock",
+    "timer",
+    "new-year",
+    "new-years-eve",
+    "sale-countdown",
+    "launch",
+    "urgency",
+    "ecommerce",
+    "shopify",
+    "website-effects",
+    "fluri"
+  ],
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./global": "./dist/countdown.global.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/countdown.global.js",
+  "jsdelivr": "./dist/countdown.global.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fluritheme/countdown.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fluritheme/countdown/issues"
+  }
+}
